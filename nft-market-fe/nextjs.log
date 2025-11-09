@@ -1,0 +1,398 @@
+
+> nft-market-fe@0.1.0 dev /Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe
+> next dev
+
+ ⚠ i18n configuration in next.config.ts is unsupported in App Router.
+Learn more about internationalization in App Router: https://nextjs.org/docs/app/building-your-application/routing/internationalization
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /Users/zhangbin/pnpm-lock.yaml as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * /Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/pnpm-lock.yaml
+
+ ⚠ Port 3000 is in use by an unknown process, using available port 3001 instead.
+   ▲ Next.js 15.5.6
+   - Local:        http://localhost:3001
+   - Network:      http://172.20.10.14:3001
+
+ ✓ Starting...
+ ✓ Ready in 15.8s
+ ○ Compiling /portfolio ...
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+Module not found: Can't resolve 'pino-pretty' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib'
+
+Import trace for requested module:
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/pino.js
+./node_modules/.pnpm/@walletconnect+logger@2.1.2/node_modules/@walletconnect/logger/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+universal-provider@2.21.1_bufferutil@4.0.9_typescript@5.9.3_utf-8-validate@5.0.10_zod@4.1.12/node_modules/@walletconnect/universal-provider/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+ethereum-provider@2.21.1_@types+react@18.3.26_bufferutil@4.0.9_react@18._c661a92ec487b6cb469982435e21603e/node_modules/@walletconnect/ethereum-provider/dist/index.es.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/walletConnect.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ GET /portfolio 200 in 106073ms
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+Module not found: Can't resolve 'pino-pretty' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib'
+
+Import trace for requested module:
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/pino.js
+./node_modules/.pnpm/@walletconnect+logger@2.1.2/node_modules/@walletconnect/logger/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+universal-provider@2.21.1_bufferutil@4.0.9_typescript@5.9.3_utf-8-validate@5.0.10_zod@4.1.12/node_modules/@walletconnect/universal-provider/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+ethereum-provider@2.21.1_@types+react@18.3.26_bufferutil@4.0.9_react@18._c661a92ec487b6cb469982435e21603e/node_modules/@walletconnect/ethereum-provider/dist/index.es.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/walletConnect.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/.next/cache/webpack/server-development/0.pack.gz_' -> '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/.next/cache/webpack/server-development/0.pack.gz'
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+Module not found: Can't resolve 'pino-pretty' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib'
+
+Import trace for requested module:
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/pino.js
+./node_modules/.pnpm/@walletconnect+logger@2.1.2/node_modules/@walletconnect/logger/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+universal-provider@2.21.1_bufferutil@4.0.9_typescript@5.9.3_utf-8-validate@5.0.10_zod@4.1.12/node_modules/@walletconnect/universal-provider/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+ethereum-provider@2.21.1_@types+react@18.3.26_bufferutil@4.0.9_react@18._c661a92ec487b6cb469982435e21603e/node_modules/@walletconnect/ethereum-provider/dist/index.es.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/walletConnect.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/.next/cache/webpack/client-development/2.pack.gz_' -> '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/.next/cache/webpack/client-development/2.pack.gz'
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+   ▲ Next.js 15.5.6
+   - Local:        http://localhost:3001
+   - Network:      http://172.20.10.14:3001
+
+ ✓ Starting...
+ ✓ Ready in 13.4s
+ ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+   ▲ Next.js 15.5.6
+   - Local:        http://localhost:3001
+   - Network:      http://172.20.10.14:3001
+
+ ✓ Starting...
+ ✓ Ready in 7.1s
+ ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+   ▲ Next.js 15.5.6
+   - Local:        http://localhost:3001
+   - Network:      http://172.20.10.14:3001
+
+ ✓ Starting...
+ ✓ Ready in 9.1s
+ ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+   ▲ Next.js 15.5.6
+   - Local:        http://localhost:3001
+   - Network:      http://172.20.10.14:3001
+
+ ✓ Starting...
+ ✓ Ready in 23.7s
+ ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+   ▲ Next.js 15.5.6
+   - Local:        http://localhost:3001
+   - Network:      http://172.20.10.14:3001
+
+ ✓ Starting...
+ ✓ Ready in 15.5s
+ ○ Compiling / ...
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+Module not found: Can't resolve 'pino-pretty' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib'
+
+Import trace for requested module:
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/pino.js
+./node_modules/.pnpm/@walletconnect+logger@2.1.2/node_modules/@walletconnect/logger/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+universal-provider@2.21.1_bufferutil@4.0.9_typescript@5.9.3_utf-8-validate@5.0.10_zod@4.1.12/node_modules/@walletconnect/universal-provider/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+ethereum-provider@2.21.1_@types+react@18.3.26_bufferutil@4.0.9_react@18._c661a92ec487b6cb469982435e21603e/node_modules/@walletconnect/ethereum-provider/dist/index.es.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/walletConnect.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+ ⚠ ./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+Module not found: Can't resolve '@react-native-async-storage/async-storage' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es'
+
+Import trace for requested module:
+./node_modules/.pnpm/@metamask+sdk@0.33.1_bufferutil@4.0.9_utf-8-validate@5.0.10/node_modules/@metamask/sdk/dist/browser/es/metamask-sdk.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/metaMask.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+Module not found: Can't resolve 'pino-pretty' in '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib'
+
+Import trace for requested module:
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/lib/tools.js
+./node_modules/.pnpm/pino@7.11.0/node_modules/pino/pino.js
+./node_modules/.pnpm/@walletconnect+logger@2.1.2/node_modules/@walletconnect/logger/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+universal-provider@2.21.1_bufferutil@4.0.9_typescript@5.9.3_utf-8-validate@5.0.10_zod@4.1.12/node_modules/@walletconnect/universal-provider/dist/index.es.js
+./node_modules/.pnpm/@walletconnect+ethereum-provider@2.21.1_@types+react@18.3.26_bufferutil@4.0.9_react@18._c661a92ec487b6cb469982435e21603e/node_modules/@walletconnect/ethereum-provider/dist/index.es.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/walletConnect.js
+./node_modules/.pnpm/@wagmi+connectors@6.1.3_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18.3.26_366ce749e80aabeeff9a9a91fb98339d/node_modules/@wagmi/connectors/dist/esm/exports/index.js
+./node_modules/.pnpm/wagmi@2.19.2_@tanstack+query-core@5.90.7_@tanstack+react-query@5.90.7_react@18.3.1__@ty_425db1b369b7b5df878766e1567da2bf/node_modules/wagmi/dist/esm/exports/connectors.js
+./node_modules/.pnpm/@rainbow-me+rainbowkit@2.2.9_@tanstack+react-query@5.90.7_react@18.3.1__@types+react@18_c904986b25f15f095d7fc142945ad2c6/node_modules/@rainbow-me/rainbowkit/dist/index.js
+./app/client-layout.tsx
+./app/client-layout-wrapper.tsx
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/.next/cache/webpack/server-development/2.pack.gz_' -> '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/.next/cache/webpack/server-development/2.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/.next/cache/webpack/client-development/2.pack.gz_' -> '/Users/zhangbin/Desktop/project/ProjectBreakdown-NFTMarket/nft-market-fe/.next/cache/webpack/client-development/2.pack.gz'
+ ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+   ▲ Next.js 15.5.6
+   - Local:        http://localhost:3001
+   - Network:      http://172.20.10.14:3001
+
+ ✓ Starting...
+ ✓ Ready in 12s
+(node:27707) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)

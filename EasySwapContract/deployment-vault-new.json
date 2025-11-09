@@ -1,0 +1,14 @@
+{
+  "network": "sepolia",
+  "timestamp": "2025-11-08T09:55:26.795Z",
+  "vault": {
+    "address": "0x7dF33EE01e49cDbC27627741e07330065F50649D",
+    "owner": "0xf0aC9747345c23B6ba451d9103F8C2785800998D",
+    "orderBook": "0x137b3c2339926B34C5012FA2dE8344da2AC72D11"
+  },
+  "orderBook": {
+    "address": "0x137b3c2339926B34C5012FA2dE8344da2AC72D11",
+    "needsUpdate": true,
+    "updateCommand": "npx hardhat run scripts/update_orderbook_vault.js --network sepolia"
+  }
+}
